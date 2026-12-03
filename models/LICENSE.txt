@@ -1,0 +1,15 @@
+body.e11 is the 3D body of the pain screen of Eleven.
+
+It is a reduced and regrouped copy of the muscles and bones of:
+  Z-Anatomy, the libre 3D atlas of anatomy, CC BY-SA 4.0
+  https://github.com/Z-Anatomy/Models-of-human-anatomy
+which is built on:
+  BodyParts3D, The Database Center for Life Science, CC BY-SA 2.1 Japan
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+
+body.e11 is shared under the same licence: Creative Commons Attribution ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+What was changed: parts inside the body and the sheets that cover the muscles were left out, the parts were grouped
+by area, the number of triangles was cut down, and the result was saved in a compact format.
+It is made with scripts/build_body_model.py in the Eleven repository.

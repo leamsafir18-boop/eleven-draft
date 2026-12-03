@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <!-- iPhone: "Add to Home Screen" opens the draft full screen, without the Safari bars. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Eleven" />
+    <link rel="manifest" href="/eleven-draft/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/eleven-draft/icons/icon_180.png" />
+    <link rel="icon" type="image/svg+xml" href="/eleven-draft/icons/icon.svg" />
+    <title>Eleven app, draft two</title>
+    <!-- PREVIEW ONLY. Loads the three fonts from Google Fonts so the founder sees the real faces.
+         A Google Fonts request sends the visitor's IP address to Google, so the shipped PWA must self host
+         the font files (Step 5 PWA). System fonts are the fallback in tokens.css. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/eleven-draft/assets/app-v5fs2eNa.js"></script>
+    <link rel="stylesheet" crossorigin href="/eleven-draft/assets/app-CbZ82kn1.css">
+  </head>
+  <body>
+    <!-- Launch screen: the Eleven mark, white on black, is the first thing on screen when the app opens. It is plain
+         HTML with its own styles, so it paints before any script loads. src/app/main.tsx fades it out once the app is ready.
+         The paths are the ones in design/logo/eleven_mark_white.svg. -->
+    <style>#launch{z-index:1000;color:#fff;background:#0b0b0d;place-items:center;transition:opacity .4s;display:grid;position:fixed;inset:0}#launch svg{width:88px;height:88px}#launch{perspective:600px}#launch svg{animation:1.4s cubic-bezier(.65,0,.35,1) infinite launch-turn}@keyframes launch-turn{to{transform:rotateY(360deg)}}@media (prefers-reduced-motion:reduce){#launch svg{animation:none}}#launch.is-leaving{opacity:0;pointer-events:none}</style>
+    <div id="launch" role="img" aria-label="Eleven">
+      <svg viewBox="26 0 300 300" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M110 0h46v300h-56V70.47l-74 51.8V58.8Z" />
+        <path d="M242 300h-46V0h56v229.53l74-51.8v63.47Z" />
+      </svg>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>
